@@ -1,0 +1,13 @@
+# google-adk[database]==0.3.0
+yfinance==0.2.56
+psutil==5.9.5
+litellm==1.66.3
+google-generativeai==0.8.5
+python-dotenv==1.1.0
+deprecated==1.2.14
+fastmcp>=2.11.3
+click>=8.2.1
+google-adk>=1.5.0
+mcp>=1.13.1
+pydantic
+pinecone

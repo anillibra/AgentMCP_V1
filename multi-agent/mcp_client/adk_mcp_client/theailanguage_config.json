@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mathmcpserver": {
+      "type": "http",
+      "url": "http://localhost:6000/mcp/"
+    },
+    "server2": {
+      "type": "http_NA",
+      "url": "http://localhost:3001/mcp/"
+    },
+    "geetingmcpserver": {
+      "type": "http_NA",
+      "url": "http://localhost:8009/mcp/"
+    }
+  }
+}

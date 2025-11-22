@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mathmcpserver": {
+      "type": "http",
+      "url": "http://localhost:6000/mcp/"
+    },
+    "sqlmcpserver": {
+      "type": "http",
+      "url": "http://localhost:6001/mcp/"
+    },
+    "searchindexmcpserver": {
+      "type": "http",
+      "url": "http://localhost:6002/mcp/"
+    }
+  }
+}
